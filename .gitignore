@@ -1,4 +1,4 @@
 .venv
-cookies.*
-ENV.*
-running_data.json
+*.json
+*.md
+*.txt
